@@ -87,3 +87,6 @@ CONFIG_ZMK_POINTING=y
 CONFIG_ZMK_SLEEP=y
 # Milliseconds of inactivity before entering deep sleep (15 minutes)
 CONFIG_ZMK_IDLE_SLEEP_TIMEOUT=900000
+# Soft off: the Power off keys on the Mod layer (Shift positions) turn the keyboard off.
+# Wake each half with its reset button or by switching it off and on.
+CONFIG_ZMK_PM_SOFT_OFF=y
